@@ -11,4 +11,6 @@ hearing it once, brisk rather than gloomy, and it slides into ordinary
 sentences wherever Monday would go — "See you Nova", "Nova morning",
 "next Nova". A new star for the first day of the working week.
 
-The program writes the word to `/output/entry.txt`.
+The program writes the word to `/output/entry.txt`, after a self-check
+that the word is 1–20 characters, a single word, and not only
+white space — the competition's gate for reaching the judge.
